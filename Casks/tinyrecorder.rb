@@ -2,8 +2,8 @@
 #   brew install --cask 33to9/tap/tinyrecorder
 # CI (.github/workflows/build.yml, job "homebrew") rewrites version + sha256 on every tag release.
 cask "tinyrecorder" do
-  version "1.8.28"
-  sha256 "640751e2b314680ec9615f5b309da4c81e2099a7dd93def2410cab8da59125ef"
+  version "1.8.29"
+  sha256 "6672c1947eaf7d3327686951ed4a17cc5a2b9affa2760121c29a3e282f55e045"
 
   url "https://github.com/33to9/TinyRecorder/releases/download/v#{version}/TinyRecorder_v#{version}.dmg"
   name "TinyRecorder"
