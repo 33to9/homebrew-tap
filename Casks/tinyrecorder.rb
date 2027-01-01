@@ -2,12 +2,12 @@
 #   brew install --cask 33to9/tap/tinyrecorder
 # CI (.github/workflows/build.yml, job "homebrew") rewrites version + sha256 on every tag release.
 cask "tinyrecorder" do
-  version "1.8.53"
-  sha256 "5c9fe2e1ddb947c38598790f439ab99fa1b61d21bfbfc2dc237defdccb417b56"
+  version "1.8.54"
+  sha256 "d6d520294becfcc58fd439c9ebe3f97f2205b15d7d82ed8ce662850ed229619b"
 
   url "https://github.com/33to9/TinyRecorder/releases/download/v#{version}/TinyRecorder_v#{version}.dmg"
   name "TinyRecorder"
-  desc "Free, open-source macOS screen and system-audio recorder with CLI & AppleScript"
+  desc "Free, open-source screen and system-audio recorder with CLI & AppleScript"
   homepage "https://www.tinyrecorder.app"
 
   livecheck do
